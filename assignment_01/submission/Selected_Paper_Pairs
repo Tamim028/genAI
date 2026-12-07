@@ -1,0 +1,23 @@
+Pair 1 (Attention Mechanism and Model Explainability)
+----------------------------------------------------------------------------
+Paper A: Attention is not Explanation — Jain & Wallace (2019)
+Link: https://aclanthology.org/N19-1357.pdf
+Paper B: Attention is not not Explanation — Wiegreffe & Pinter (2019)
+Link: https://arxiv.org/pdf/1908.04626
+Disagreement: Paper A argues that attention weights cannot reliably explain model predictions because different attention distributions can produce similar outputs. Paper B challenges this conclusion, demonstrating that attention can provide meaningful explanations under appropriate evaluation methods. The disagreement arises mainly from differences in experimental methodology.
+
+Pair 2 (Impact of Generative AI on Student Learning)
+----------------------------------------------------------------------------
+Paper A: Experimental Evidence on the Learning Impact of Generative AI — Contractor & Reyes (2026)
+Link: https://arxiv.org/pdf/2607.08849
+Paper B: ChatGPT as a Cognitive Crutch: Evidence from a Randomized Controlled Trial on Knowledge Retention — Barcaui (2025)
+Link: https://www.csueastbay.edu/writing/files/docs/chat-gpt-as-cognitive-crutch.pdf
+Disagreement: Paper A reports higher immediate scores and a positive one-week estimate (+0.21 SD, p = .068). Paper B reports significantly lower retention after 45 days in the ChatGPT-assisted group. The disagreement may arise from differences in learning activities, AI usage and assessment periods.
+
+Pair 3 (RAG vs. Long-Context LLMs)
+----------------------------------------------------------------------------
+Paper A: LongRAG: A Dual-Perspective Retrieval-Augmented Generation Paradigm for Long-Context Question Answering (2024)
+Link: https://aclanthology.org/2024.emnlp-main.1259.pdf
+Paper B: Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach — Li et al. (2024)
+Link: https://aclanthology.org/2024.emnlp-industry.66.pdf
+Disagreement: Paper A demonstrates that its LongRAG architecture outperforms long-context LLMs by up to 6.94% in question-answering tasks. However, Paper B concludes that long-context LLMs generally outperform RAG when sufficient computational resources are available. The disagreement arises from differences in retrieval architectures, datasets and experimental conditions.

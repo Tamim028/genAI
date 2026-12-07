@@ -1,0 +1,13 @@
+{
+  "pair_id": "pair2",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "timestamp": "2026-12-07T19:21:20",
+  "output": {
+    "conflicting_claim": "Access to generative AI improves learning outcomes versus impairs long-term knowledge retention",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports that AI use raises test scores immediately and retains a smaller gain after one week, especially when used as a tutor. Paper B finds that unrestricted ChatGPT use leads to significantly lower scores on a surprise test 45 days later, indicating poorer long-term retention. The two studies thus present opposing conclusions about the effect of AI on learning."
+  },
+  "raw_response": "{\"conflicting_claim\":\"Access to generative AI improves learning outcomes versus impairs long-term knowledge retention\",\"conflict_type\":\"contradictory_results\",\"explanation\":\"Paper A reports that AI use raises test scores immediately and retains a smaller gain after one week, especially when used as a tutor. Paper B finds that unrestricted ChatGPT use leads to significantly lower scores on a surprise test 45 days later, indicating poorer long-term retention. The two studies thus present opposing conclusions about the effect of AI on learning.\"}"
+}

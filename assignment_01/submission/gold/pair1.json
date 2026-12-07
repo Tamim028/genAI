@@ -1,0 +1,21 @@
+{
+  "pair_id": "chowdhury-pair1",
+  "domain": "computer science (NLP / explainability)",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/N19-1357"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/D19-1002"
+  },
+  "conflicting_claim": "Attention weights in RNN-based NLP classifiers provide meaningful explanations of the model's predictions.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 4.1, Table 2 and Figure 2: attention is only weakly correlated (Kendall tau) with gradient and leave-one-out feature importance for BiLSTM encoders. Section 4.2, Figures 3-5: randomly permuted attention and adversarial attention distributions with high JS divergence from the original leave predictions largely unchanged. Conclusion: attention is not a faithful explanation.",
+  "evidence_b": "Section 3.2, Table 2: on several of J&W's datasets a uniform-attention model performs about as well as learned attention, so these tasks cannot test whether attention matters. Section 3.3, Figure 3: the adversarial JS divergences are comparable to the variance across random seeds. Section 3.4, Table 3: pretrained attention weights help a non-contextual MLP more than uniform or adversarial weights. Section 4, Table 4: adversarial attention trained end-to-end (model-consistent) performs poorly as a guide in the diagnostic. Section 5: whether attention is an explanation depends on the definition (plausible vs. faithful).",
+  "explanation": "Jain & Wallace conclude that attention is not explanation because it correlates poorly with other importance measures and alternative attention distributions give the same prediction. Wiegreffe & Pinter argue that this conclusion follows from the experimental setup: J&W swap attention per instance without retraining, use tasks where attention is barely needed, and assume one definition of explanation. Under model-consistent adversarial training, seed-variance baselines and a diagnostic MLP, learned attention still carries meaningful information, so the disagreement is about how to test explainability rather than about raw results."
+}

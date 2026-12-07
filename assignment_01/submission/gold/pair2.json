@@ -1,0 +1,21 @@
+{
+  "pair_id": "chowdhury-pair2",
+  "domain": "education / learning sciences",
+  "paper_a": {
+    "title": "Experimental Evidence on the Learning Impact of Generative AI",
+    "authors": "Zara Contractor, Germán Reyes",
+    "year": 2026,
+    "doi_or_url": "https://arxiv.org/abs/2607.08849"
+  },
+  "paper_b": {
+    "title": "ChatGPT as a Cognitive Crutch: Evidence from a Randomized Controlled Trial on Knowledge Retention",
+    "authors": "André Barcaui",
+    "year": 2025,
+    "doi_or_url": "https://doi.org/10.1016/j.ssaho.2025.102287"
+  },
+  "conflicting_claim": "Using generative AI (ChatGPT) while studying improves students' retained knowledge, measured by an unaided test after a delay.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 4.2, Table 4: in a proctored, in-person RCT at Middlebury College (single timed session: study an unfamiliar topic and write an essay), AI access raises the immediate unaided test score by 7.2 pp (0.28 SD, p = 0.021) and the score one week later by 3.9 pp (0.21 SD, p = 0.068). Section 5.3, Table 7: gains persist for students who use AI as a tutor ('augmentation') and fade for those who let AI write ('automation').",
+  "evidence_b": "Sections 8.5–8.6 and 9, Figs. 4–5: 120 undergraduates began the randomized study and 85 completed the delayed test. The study compared ChatGPT-assisted study with traditional study. On a surprise retention test 45 days later the ChatGPT group scored 57.5% vs. 68.5% (t(83) = -3.19, p = .002, Cohen's d = 0.68).",
+  "explanation": "Paper A reports an immediate improvement and a positive one-week point estimate (+0.21 SD, p = .068). Paper B reports significantly lower retention after 45 days. Part of the conflict may come from scope differences rather than a true contradiction: Paper A uses a short, proctored, single-session task with a 1-week delay and separates tutor-like from writing-delegation use, while Paper B allows unrestricted ChatGPT study and tests after 45 days. Paper A's own result that gains fade under 'automation' use is consistent with Paper B's 'cognitive crutch' mechanism."
+}

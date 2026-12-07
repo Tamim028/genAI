@@ -1,0 +1,13 @@
+{
+  "pair_id": "pair1",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "timestamp": "2026-12-07T19:21:19",
+  "output": {
+    "conflicting_claim": "Attention mechanisms provide meaningful explanations for model predictions",
+    "conflict_type": "definition_scope_mismatch",
+    "explanation": "Paper A argues that attention weights do not correlate with feature importance and thus cannot serve as explanations. Paper B contends that, under alternative definitions and testing protocols, attention can be interpreted as explanatory. The disagreement stems from differing notions of what constitutes an explanation rather than purely empirical contradictions."
+  },
+  "raw_response": "{\"conflicting_claim\":\"Attention mechanisms provide meaningful explanations for model predictions\",\"conflict_type\":\"definition_scope_mismatch\",\"explanation\":\"Paper A argues that attention weights do not correlate with feature importance and thus cannot serve as explanations. Paper B contends that, under alternative definitions and testing protocols, attention can be interpreted as explanatory. The disagreement stems from differing notions of what constitutes an explanation rather than purely empirical contradictions.\"}"
+}

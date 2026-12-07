@@ -1,0 +1,32 @@
+{
+  "pair1/few_shot_cot": {
+    "claim_correct": true,
+    "explanation_score": 4,
+    "notes": "Identifies the claim and summarizes both test designs. The explanation emphasizes definitions and leaves out the seed-variance and model-consistency controls."
+  },
+  "pair2/few_shot_cot": {
+    "claim_correct": true,
+    "explanation_score": 4,
+    "notes": "Identifies the retention disagreement and explains how follow-up timing and AI use differ. It leaves out uncertainty in the one-week estimate."
+  },
+  "pair3/few_shot_cot": {
+    "claim_correct": true,
+    "explanation_score": 4,
+    "notes": "Identifies the performance disagreement and explains the role of datasets, model sizes, and protocols. It provides limited detail about the specific long-context baselines and retrieval setups."
+  },
+  "pair1/zero_shot": {
+    "claim_correct": true,
+    "explanation_score": 3,
+    "notes": "Identifies the attention-explainability claim. Overstates weak correlation as no correlation and omits the counterfactual attention tests."
+  },
+  "pair2/zero_shot": {
+    "claim_correct": true,
+    "explanation_score": 3,
+    "notes": "Identifies the retention disagreement and reports both follow-up periods. It treats the different settings as a direct conflict and overstates the certainty of the one-week gain."
+  },
+  "pair3/zero_shot": {
+    "claim_correct": true,
+    "explanation_score": 3,
+    "notes": "Identifies the comparison between RAG and long-context models. It describes the opposite rankings but leaves out the model and baseline differences that explain them."
+  }
+}

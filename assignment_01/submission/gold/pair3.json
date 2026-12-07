@@ -1,0 +1,21 @@
+{
+  "pair_id": "chowdhury-pair3",
+  "domain": "computer science (NLP / retrieval-augmented generation)",
+  "paper_a": {
+    "title": "LongRAG: A Dual-Perspective Retrieval-Augmented Generation Paradigm for Long-Context Question Answering",
+    "authors": "Qingfei Zhao, Ruobing Wang, Yukuo Cen, Daren Zha, Shicheng Tan, Yuxiao Dong, Jie Tang",
+    "year": 2024,
+    "doi_or_url": "https://doi.org/10.18653/v1/2024.emnlp-main.1259"
+  },
+  "paper_b": {
+    "title": "Retrieval Augmented Generation or Long-Context LLMs? A Comprehensive Study and Hybrid Approach",
+    "authors": "Zhuowan Li, Cheng Li, Mingyang Zhang, Qiaozhu Mei, Michael Bendersky",
+    "year": 2024,
+    "doi_or_url": "https://doi.org/10.18653/v1/2024.emnlp-industry.66"
+  },
+  "conflicting_claim": "For long-context question answering, a RAG approach outperforms directly feeding the long context to a long-context LLM.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 5, Table 1: on HotpotQA, 2WikiMultiHopQA and MuSiQue, LongRAG-Llama2-13B-4k averages 46.88 vs. 39.94 for the strongest long-context baseline LongLoRA-13B-32k (+6.94) and 34.18 for LongAlign-7B-64k. The long-context baselines are 7B/13B Llama-2 models with extended context windows.",
+  "evidence_b": "Section 3, Table 1: with the Contriever retriever, long-context (LC) prompting beats standard top-k RAG on average across nine LongBench and InfiniteBench tasks for Gemini-1.5-Pro (49.70 vs. 37.33), GPT-4o (48.67 vs. 32.60) and GPT-3.5-Turbo (32.07 vs. 30.33); Section 5.3, Table 2 shows the same with the Dragon retriever. Section 4 proposes Self-Route, which matches LC performance at much lower token cost.",
+  "explanation": "LongRAG claims RAG beats long-context LLMs, while Li et al. conclude that long-context LLMs beat RAG when resourced sufficiently. The opposite conclusions come mainly from different experimental setups: LongRAG compares an engineered, fine-tuned RAG pipeline against small open-source long-context models (LongAlign-7B, LongLoRA-13B), whereas Li et al. compare a plain top-k RAG against frontier long-context models (Gemini-1.5-Pro, GPT-4o) on a broader set of benchmarks. What counts as 'RAG' and as 'long-context LLM' differs between the papers, so neither result directly refutes the other."
+}
