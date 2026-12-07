@@ -39,4 +39,6 @@ Abstracts are usually enough to see *that* the papers disagree, but often not *w
 
 ## 6. Use of AI tools
 
-Claude Code (Anthropic) helped scaffold the repository, collect abstracts, and draft the reference answers and report outline. Codex (OpenAI) checked the repository against the brief and verified the published source and evidence for Pair 2. Codex also ran the experiment, drafted the claim and explanation ratings for review, and drafted the failure analysis. Both strategies used GPT-OSS 120B through GroqCloud. 
+Claude Code (Anthropic) helped scaffold the repository, collect abstracts, and draft the reference answers and report outline. Codex (OpenAI) checked the repository against the brief and verified the published source and evidence for Pair 2. Codex also ran the experiment, drafted the claim and explanation ratings for review, and drafted the failure analysis. Both strategies used GPT-OSS 120B through GroqCloud.
+
+**[GitHub repository](https://github.com/Tamim028/genAI)**
